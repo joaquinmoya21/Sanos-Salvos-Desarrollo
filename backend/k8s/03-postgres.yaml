@@ -199,7 +199,8 @@ metadata:
   name: postgres
   namespace: sanos-salvos
 spec:
-  selector:
+  selector:14
+  
     app: postgres
   ports:
     - port: 5432
